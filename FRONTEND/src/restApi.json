@@ -1,0 +1,151 @@
+{
+    "data": [
+        {"ourQualities" : [
+            {
+                "id": 1,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/v1781415118/quality_food_idnqnn.svg",
+                "title": "QUALITY FOOD",
+                "description": "We prepare every dish using fresh ingredients, traditional recipes, and the highest standards of quality to ensure an authentic Gujarati dining experience." 
+            },
+            {
+                "id": 2,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/v1781415118/super_taste_uced2s.svg",
+                "title": "SUPER TASTE",
+                "description": "Our carefully crafted recipes bring together rich flavors and aromatic spices, delivering the true taste of Gujarat in every bite." 
+            },
+            {
+                "id": 3,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/v1781415118/fast_delivery_rbld9x.svg",
+                "title": "FAST DELIVERY",
+                "description": "Enjoy your favorite Gujarati meals delivered quickly and fresh to your doorstep, ensuring great taste and convenience every time." 
+            }
+        ],
+        "dishes": [
+            {
+                "id": 1,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362116/khaaman_dhokla_tmi70v.jpg",
+                "title": "Dhokla",
+                "category": "Breakfast"
+            },
+            {
+                "id": 2,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362115/Gujarati_Thali_2_mgbtt8.jpg",
+                "title": "Gujarati Thali",
+                "category": "Lunch"
+            },
+            {
+                "id": 3,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362114/Fafda_Jalebi_exqsdc.jpg",
+                "title": "Fafda Jalebi",
+                "category": "Breakfast"
+            },
+            {
+                "id": 4,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362116/Dal_Dhokli_gxd3c4.jpg",
+                "title": "Dal Dhokli",
+                "category": "Dinner"
+            },
+            {
+                "id": 5,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362116/Chai_paratha_pzdknj.jpg",
+                "title": "Paratha with Tea",
+                "category": "Breakfast"
+            },
+            {
+                "id": 6,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362116/Sev_Tameta_nu_Shaak_icajth.jpg",
+                "title": "Sev Tameta Nu Shaak",
+                "category": "Lunch"
+            },
+            {
+                "id": 7,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362122/Kadhi_Khichadi_w2csg8.jpg",
+                "title": "Khichdi Kadhi",
+                "category": "Dinner"
+            },
+            {
+                "id": 8,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362115/Undhiyu_with_puri_sbchow.jpg",
+                "title": "Undhiyu with Puri",
+                "category": "Lunch"
+            }
+        ],
+        "team": [
+            {
+                "id": 1,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362114/c1_wwcprm.jpg",
+                "name": "Harshad Patel",
+                "designation": "Head Chef"
+            },
+            {
+                "id": 2,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362114/c2_ehssky.jpg",
+                "name": "Jignesh Bhatt",
+                "designation": "Gujarati Cuisine Specialist"
+            },
+            {
+                "id": 3,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362115/c4_ha3jl7.jpg",
+                "name": "Mehul Shah",
+                "designation": "Thali Expert"
+            },
+            {
+                "id": 4,
+                "image": "https://res.cloudinary.com/dgyhpayic/image/upload/q_auto/f_auto/v1781362115/c3_dn8vby.jpg",
+                "name": "Dhruv Joshi",
+                "designation": "Kitchen Manager"
+            }
+        ],
+        "who_we_are": [
+            {
+                "id": 1,
+                "number": "6",
+                "title": "Restaurants"
+            },
+            {
+                "id": 2,
+                "number": "15",
+                "title": "Recipe Masters"
+            },
+            {
+                "id": 3,
+                "number": "5",
+                "title": "Years Of Experience"
+            },
+            {
+                "id": 4,
+                "number": "60+",
+                "title": "Food Dishes"
+            }
+        ],
+        "navbarLinks": [
+            {
+                "id": 1,
+                "title": "HOME",
+                "link": "heroSection"
+            },
+            {
+                "id": 2,
+                "title": "ABOUT US",
+                "link": "about"
+            },
+            {
+                "id": 3,
+                "title": "SERVICES",
+                "link": "qualities"
+            },
+            {
+                "id": 4,
+                "title": "TEAM",
+                "link": "team"
+            },
+            {
+                "id": 5,
+                "title": "RESERVATION",
+                "link": "reservation"
+            }
+        ]
+    
+    } 
+    ]
+}
